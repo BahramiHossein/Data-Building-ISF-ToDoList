@@ -1,0 +1,5 @@
+task Reading_Computer_Architecture reading_with_doing_a_project 2025-01-17_22:00 done
+subtask Reading_Computer_Architecture Chapter_1 Introduction_to_Computer_Architecture 2025-01-10_22:00 to_do
+subtask Reading_Computer_Architecture Chapter_2 Processor_Design 2025-01-11_22:00 to_do
+task Reading_Algorithm_Design Reading_with_solving_problems 2025-01-12_10:00 done
+subtask Reading_Algorithm_Design Chapter_1 Introduction_to_Algorithms 2025-01-11_20:00 to_do
